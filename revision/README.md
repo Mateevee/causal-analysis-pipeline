@@ -44,6 +44,16 @@ The scripts in `offline/` need the runs of the paper, located through
 `execution/`. Run folders (`Results*/`) are not distributed: the code here
 produces them.
 
+Table S34 (re-estimation on data not used for selection) takes two steps: the
+runs, and then the corrected evaluation, which reads them, runs no method again,
+and gives the values of the table. The evaluation printed by the first script is
+the earlier one; its header states what was corrected.
+
+```
+python revision/execution/r1_4c_sample_split.py rodar
+python revision/offline/r1_4c_corrected_evaluation.py
+```
+
 ## Notes
 
 - Code, comments, docstrings and protocols were written in Portuguese, the

@@ -26,6 +26,17 @@ Design (fixed before running)
     same data) and (ii) the re-estimation in B; on the false links, the fraction
     whose interval in B excludes zero.
 
+Correction (2026-12-13)
+  Table S34 no longer reports the evaluation of this script, whose code is kept
+  as it was run. Two points of it were corrected:
+    - "Nothing from B enters the selection" was not exact: evaluate() computes on
+      half B the autoregressive order of the target and the ranking that applies
+      the cap on the number of controls;
+    - the design compares the interval of half A with the coefficient standardized
+      by the deviations of half B, although half A is standardized by its own.
+  revision/offline/r1_4c_corrected_evaluation.py reads the output of this script
+  and gives the values of Table S34.
+
 Usage
   python revision/execution/r1_4c_sample_split.py rodar [--verificar]   (pipeline on half A; ~1 h)
   python revision/execution/r1_4c_sample_split.py avaliar

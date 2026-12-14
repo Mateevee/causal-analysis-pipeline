@@ -83,7 +83,10 @@ to `PIPELINE_CONFIG` in `Config/execution.py`:
 
 The paper recommends the corrected variant for new applications, particularly
 on large graphs or on series without autocorrelation of their own; it does not
-replace the default configuration in the paper's comparisons.
+replace the default configuration in the paper's comparisons. Its time-axis
+test covers only lags 1 to 5, whatever `max_lag`: when every lagged dependence
+of a dataset lies beyond lag 5, neither rule sees it and the lagged links are
+dropped (Section III-D2 of the paper).
 
 ## Data
 
